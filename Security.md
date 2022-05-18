@@ -36,7 +36,7 @@ A more recommended approach is to keep the database and key in a encrypted USB f
 2. click <kbd>Encrypt</kbd> button and select a proper place to store your **Key File**.
 
 <p align="center">
-    <img src="https://github.com/OneRemote/PRemoteM/raw/Doc/DocPic/Encryption.jpg" width="300"/>
+    <img src="https://github.com/1Remote/PRemoteM/raw/Doc/DocPic/Encryption.jpg" width="300"/>
 </p>
 
 # 简体中文
@@ -74,5 +74,5 @@ PRemoteM 设计的初衷在于希望用户能随时随地快速地开启新的�
 2. 点击 <kbd>生成加密</kbd> 按钮后，你的数据将被加密，请将生成的**私钥**妥善保管.
 
 <p align="center">
-    <img src="https://github.com/OneRemote/PRemoteM/raw/Doc/DocPic/Encryption.jpg" width="300"/>
+    <img src="https://github.com/1Remote/PRemoteM/raw/Doc/DocPic/Encryption.jpg" width="300"/>
 </p>

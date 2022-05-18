@@ -5,7 +5,7 @@
 
 若需要启动更高版本的会话，请自行修改 VNC 的 Runner.
 
-Runner 的更换方法：https://github.com/OneRemote/PRemoteM/wiki/Protocol-Runner
+Runner 的更换方法：https://github.com/1Remote/PRemoteM/wiki/Protocol-Runner
 
 参考/FYR：https://github.com/mRemoteNG/mRemoteNG/issues/2025
 

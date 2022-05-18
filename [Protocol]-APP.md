@@ -12,6 +12,6 @@ APP 协议允许你使用 PRemoteM 启动一个外部 exe 程序。
 
 ## NoMachine
 
-[![image](https://user-images.githubusercontent.com/10143738/141422142-f2762440-edca-4e01-bf5f-85bb454c263b.png)](https://github.com/OneRemote/PRemoteM/wiki/Protocol:-APP:-NoMachine)
+[![image](https://user-images.githubusercontent.com/10143738/141422142-f2762440-edca-4e01-bf5f-85bb454c263b.png)](https://github.com/1Remote/PRemoteM/wiki/Protocol:-APP:-NoMachine)
 
-[More](https://github.com/OneRemote/PRemoteM/wiki/Protocol:-APP:-NoMachine)
+[More](https://github.com/1Remote/PRemoteM/wiki/Protocol:-APP:-NoMachine)

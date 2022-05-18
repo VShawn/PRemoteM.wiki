@@ -19,18 +19,18 @@ Since the latest version of NoMachine no longer provides a session starting meth
 
 1. Make suere the configurations are completed in NoMachine and the target machine can be connected. Now right click and save the `.nxs` file to the location where it is easy to find.
 
-![](https://raw.githubusercontent.com/OneRemote/PRemoteM/Doc/DocPic/NoMachine/1.jpg)
+![](https://raw.githubusercontent.com/1Remote/PRemoteM/Doc/DocPic/NoMachine/1.jpg)
 
 2. In PRemoteM, add a new configuration of `APP` protocol type.
    - Fill the path of NXPlayer.exe into the EXE path field
    - Fill the path of `.nxs` file into the parameter field
    - Save
 
-![](https://raw.githubusercontent.com/OneRemote/PRemoteM/Doc/DocPic/NoMachine/2.jpg)
+![](https://raw.githubusercontent.com/1Remote/PRemoteM/Doc/DocPic/NoMachine/2.jpg)
 
 3. Then you can quickly start your NoMachine session from PRemoteM.
 
-![](https://raw.githubusercontent.com/OneRemote/PRemoteM/Doc/DocPic/NoMachine/3.jpg)
+![](https://raw.githubusercontent.com/1Remote/PRemoteM/Doc/DocPic/NoMachine/3.jpg)
 
 This method is also applicable to other command parameters supported session launcher, such as PUTTY, WINSCP, etc.
 
@@ -50,18 +50,18 @@ Even you can use this method to add one other programs (such as Word, NotePad, e
 
 1. 首先在 NoMachine 中完成所有配置，并且确保目标机器能够被连接。右键将 `.nxs` 配置文件保存到便于找到的位置。
 
-![](https://raw.githubusercontent.com/OneRemote/PRemoteM/Doc/DocPic/NoMachine/1.jpg)
+![](https://raw.githubusercontent.com/1Remote/PRemoteM/Doc/DocPic/NoMachine/1.jpg)
 
 2. 在 PRemoteM 中新建一个配置，选择 `APP` 类型。
    - 在 exe 路径栏中填入 nxplayer.exe 的路径
    - 在 parameter 栏中填入刚才保存的 `.nxs` 文件路径
    - 保存即可
 
-![](https://raw.githubusercontent.com/OneRemote/PRemoteM/Doc/DocPic/NoMachine/2.jpg)
+![](https://raw.githubusercontent.com/1Remote/PRemoteM/Doc/DocPic/NoMachine/2.jpg)
 
 3. 之后便可以从 PRemoteM 快速启动你的 NoMachine 会话。
 
-![](https://raw.githubusercontent.com/OneRemote/PRemoteM/Doc/DocPic/NoMachine/3.jpg)
+![](https://raw.githubusercontent.com/1Remote/PRemoteM/Doc/DocPic/NoMachine/3.jpg)
 
 该方法同样适用于配置其他支持命令参数的启动器，如 PuTTY、WinSCP 等。
 
